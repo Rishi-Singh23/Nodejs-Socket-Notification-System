@@ -117,5 +117,3 @@ http://localhost:5000/notifications
 
 ## Author
 Rishi Singh
-
-Rishi Singh
